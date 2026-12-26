@@ -46,7 +46,7 @@ Saved the cleaned `.xlsx` workbook inside `data/`, exported high-resolution PNG 
 
 ## Local Setup
 ```bash
-git clone https://github.com
+git clone https://github.com/MLM-47/hospital_supplier_diversity
 cd hospital_supplier_diversity
 uv sync
 uv run jupyter lab
