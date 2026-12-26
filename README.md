@@ -19,6 +19,8 @@ Three notebooks cover initial profiling (`data_understanding.ipynb`) and follow-
 ## Six Stages
 
 ### 1. Business Goals
+Our aim is to Measure diverse spending share across ownership categories, compare rural and urban hospitals, and track volume tied to major purchasing groups by answering the following questions. 
+
 1. Ownership & Geographic Patterns: How does diverse procurement vary by hospital ownership (Type_Control) and Urban vs. Rural setting?
 2. GPO Influence: Which Group Purchasing Organizations (Third_Party_Name) account for the largest volume of diverse hospital spend?
 3. Scale vs. Share: Does higher total hospital procurement translate proportionally into diverse supplier spend, or do smaller community hospitals outperform on percentage share?
