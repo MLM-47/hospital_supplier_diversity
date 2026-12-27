@@ -58,6 +58,8 @@ uv run jupyter lab
 3. Replace free-text purchasing-group fields with dropdown choices and default empty Tier II entries to `0`.
 
 ## Author
-Mike Levix — [@MLM-47](https://github.com/MLM-47)
+- GitHub: [@MLM-47](https://github.com)
+- Medium:Cleaning and Analyzing California’s 2025 Hospital Supplier Diversity(https://medium.com/@mlevix23/cleaning-and-analyzing-californias-2025-hospital-supplier-diversity-data-using-python-pandas-7e2f61c899b9)
+
 
 
